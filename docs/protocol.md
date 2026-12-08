@@ -1,5 +1,7 @@
 # GEM12 Screen Bus Protocol v1
 
+**English** | [简体中文](protocol.zh-CN.md)
+
 > **Overview**: A lightweight, hardware-agnostic telemetry bus and declarative UI protocol for the 960×376 built-in auxiliary LCD (USB `0416:90a1`) and MAFP touch sensor (USB `3274:8012`) on AOOSTAR / Tianbei GEM12 series mini PCs. Built on top of [`asterctl`](https://github.com/expire5853/gem12-pve-display) / [`aoostar-rs`](https://github.com/zehnm/aoostar-rs).
 >
 > **Goal**: Integrate any host or LAN service (Proxmox VE, NAS, LLM inference server, Home Assistant, router, downloader, cron alerts) via declarative JSON or a single HTTP POST—without writing display drivers, editing renderer code, or manually calculating pixel coordinates.

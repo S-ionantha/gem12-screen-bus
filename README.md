@@ -1,5 +1,7 @@
 # gem12-screen-bus
 
+**English** | [简体中文](README.zh-CN.md)
+
 A zero-dependency telemetry bus and declarative UI compiler for the built-in 2.86" `960×376` auxiliary LCD (`0416:90a1`) and MAFP touch sensor (`3274:8012`) on **AOOSTAR / Tianbei GEM12** series mini PCs.
 
 Built on top of [`asterctl`](https://github.com/expire5853/gem12-pve-display) / [`aoostar-rs`](https://github.com/zehnm/aoostar-rs).
