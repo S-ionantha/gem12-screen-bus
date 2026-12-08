@@ -1,0 +1,18 @@
+[Unit]
+Description=GEM12 Auxiliary LCD Renderer (asterctl + MAFP touch control)
+Requires=gem12-busd.service
+After=gem12-busd.service
+
+[Service]
+Type=simple
+RuntimeDirectory=gem12
+RuntimeDirectoryPreserve=yes
+ExecStartPre=/opt/gem12/bin/gem12-ctl --config-dir /etc/gem12 --run-dir /run/gem12 compile
+ExecStart=/opt/gem12/bin/asterctl --device /dev/gem12-lcd --config /run/gem12/compiled/monitor.json --config-dir /run/gem12/compiled --font-dir /etc/gem12/fonts --sensor-path /run/gem12/sensors --fingerprint 3274:8012
+Restart=always
+RestartSec=3
+Nice=10
+MemoryMax=128M
+
+[Install]
+WantedBy=multi-user.target

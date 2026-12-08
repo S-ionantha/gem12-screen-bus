@@ -1,0 +1,12 @@
+{
+  "id": "pve",
+  "enabled": true,
+  "mode": "daemon",
+  "command": [
+    "/usr/bin/python3",
+    "/opt/gem12/providers/pve_host.py",
+    "--config",
+    "/etc/gem12/providers.d/pve-config.json"
+  ],
+  "ttl_sec": 15
+}

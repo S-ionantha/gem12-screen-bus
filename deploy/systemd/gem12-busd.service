@@ -1,0 +1,18 @@
+[Unit]
+Description=GEM12 Screen Bus Daemon (telemetry scheduler, HTTP ingress, TTL watchdog)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+RuntimeDirectory=gem12
+RuntimeDirectoryPreserve=yes
+ExecStartPre=/usr/bin/install -d -m 0755 /run/gem12/sensors /run/gem12/compiled /run/gem12/tmp
+ExecStart=/usr/bin/python3 -u /opt/gem12/bin/gem12-busd --config-dir /etc/gem12 --run-dir /run/gem12
+Restart=always
+RestartSec=3
+Nice=10
+MemoryMax=128M
+
+[Install]
+WantedBy=multi-user.target

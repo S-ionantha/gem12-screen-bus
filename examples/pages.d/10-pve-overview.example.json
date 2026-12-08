@@ -1,0 +1,79 @@
+{
+  "id": "pve-overview",
+  "enabled": true,
+  "title": "PVE · Host",
+  "provider": "pve",
+  "header_badges": [
+    { "online_key": "pve_bridge_online", "offline_key": "pve_bridge_offline", "label_key": "pve_bridge_label", "width": 200 },
+    { "online_key": "pve_nic0_online", "offline_key": "pve_nic0_offline", "label_key": "pve_nic0_label", "width": 66 },
+    { "online_key": "pve_nic1_online", "offline_key": "pve_nic1_offline", "label_key": "pve_nic1_label", "width": 66 }
+  ],
+  "template": "hero-rings",
+  "rings": [
+    {
+      "title": "CPU",
+      "key": "pve_cpu_text",
+      "value_key": "pve_cpu_pct",
+      "sub_key": "pve_tctl_text",
+      "sub_color": "warn",
+      "min": 0,
+      "max": 100,
+      "thresholds": { "warn": 70, "danger": 88 }
+    },
+    {
+      "title": "MEMORY",
+      "key": "pve_ram_text",
+      "value_key": "pve_ram_pct",
+      "sub_key": "pve_ram_sub",
+      "sub_color": "text_secondary",
+      "min": 0,
+      "max": 100,
+      "thresholds": { "warn": 75, "danger": 90 }
+    }
+  ],
+  "cards": [
+    {
+      "widget": "bar",
+      "title": "ZFS POOL",
+      "key": "pve_storage0_text",
+      "sub_key": "pve_storage0_sub",
+      "value_key": "pve_storage0_pct",
+      "min": 0,
+      "max": 100,
+      "thresholds": { "warn": 75, "danger": 90 }
+    },
+    {
+      "widget": "bar",
+      "title": "LOCAL-LVM",
+      "key": "pve_storage1_text",
+      "sub_key": "pve_storage1_sub",
+      "value_key": "pve_storage1_pct",
+      "min": 0,
+      "max": 100,
+      "thresholds": { "warn": 75, "danger": 90 }
+    },
+    {
+      "widget": "metric",
+      "title": "THERMAL",
+      "key": "pve_thermal_main",
+      "sub_key": "pve_apu_watts",
+      "sub_color": "accent",
+      "caption_key": "pve_thermal_caption",
+      "color": "text_primary"
+    },
+    {
+      "widget": "metric",
+      "title": "NETWORK",
+      "key": "pve_net_rx_tx",
+      "sub_key": "pve_net_tx_sub",
+      "sub_color": "ok",
+      "caption_key": "pve_net_caption",
+      "color": "accent"
+    }
+  ],
+  "footer": [
+    { "key": "pve_load_line" },
+    { "key": "pve_guests_summary", "color": "accent" },
+    { "key": "pve_uptime_line" }
+  ]
+}

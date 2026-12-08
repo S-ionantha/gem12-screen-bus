@@ -1,0 +1,27 @@
+{
+  "id": "pve-fleet",
+  "enabled": true,
+  "title": "PVE · Fleet",
+  "provider": "pve",
+  "subtitle_key": "pve_guests_summary",
+  "template": "list-2col",
+  "rows": [
+    { "online_key": "pve_guest_0_online",  "offline_key": "pve_guest_0_offline",  "name_key": "pve_guest_0_name",  "col1_key": "pve_guest_0_cpu",  "col2_key": "pve_guest_0_mem",  "value_key": "pve_guest_0_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_1_online",  "offline_key": "pve_guest_1_offline",  "name_key": "pve_guest_1_name",  "col1_key": "pve_guest_1_cpu",  "col2_key": "pve_guest_1_mem",  "value_key": "pve_guest_1_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_2_online",  "offline_key": "pve_guest_2_offline",  "name_key": "pve_guest_2_name",  "col1_key": "pve_guest_2_cpu",  "col2_key": "pve_guest_2_mem",  "value_key": "pve_guest_2_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_3_online",  "offline_key": "pve_guest_3_offline",  "name_key": "pve_guest_3_name",  "col1_key": "pve_guest_3_cpu",  "col2_key": "pve_guest_3_mem",  "value_key": "pve_guest_3_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_4_online",  "offline_key": "pve_guest_4_offline",  "name_key": "pve_guest_4_name",  "col1_key": "pve_guest_4_cpu",  "col2_key": "pve_guest_4_mem",  "value_key": "pve_guest_4_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_5_online",  "offline_key": "pve_guest_5_offline",  "name_key": "pve_guest_5_name",  "col1_key": "pve_guest_5_cpu",  "col2_key": "pve_guest_5_mem",  "value_key": "pve_guest_5_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_6_online",  "offline_key": "pve_guest_6_offline",  "name_key": "pve_guest_6_name",  "col1_key": "pve_guest_6_cpu",  "col2_key": "pve_guest_6_mem",  "value_key": "pve_guest_6_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_7_online",  "offline_key": "pve_guest_7_offline",  "name_key": "pve_guest_7_name",  "col1_key": "pve_guest_7_cpu",  "col2_key": "pve_guest_7_mem",  "value_key": "pve_guest_7_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_8_online",  "offline_key": "pve_guest_8_offline",  "name_key": "pve_guest_8_name",  "col1_key": "pve_guest_8_cpu",  "col2_key": "pve_guest_8_mem",  "value_key": "pve_guest_8_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_9_online",  "offline_key": "pve_guest_9_offline",  "name_key": "pve_guest_9_name",  "col1_key": "pve_guest_9_cpu",  "col2_key": "pve_guest_9_mem",  "value_key": "pve_guest_9_mem_pct",  "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_10_online", "offline_key": "pve_guest_10_offline", "name_key": "pve_guest_10_name", "col1_key": "pve_guest_10_cpu", "col2_key": "pve_guest_10_mem", "value_key": "pve_guest_10_mem_pct", "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } },
+    { "online_key": "pve_guest_11_online", "offline_key": "pve_guest_11_offline", "name_key": "pve_guest_11_name", "col1_key": "pve_guest_11_cpu", "col2_key": "pve_guest_11_mem", "value_key": "pve_guest_11_mem_pct", "min": 0, "max": 100, "thresholds": { "warn": 75, "danger": 90 } }
+  ],
+  "footer": [
+    { "key": "pve_top_guest", "color": "accent" },
+    { "key": "pve_load_line" },
+    { "key": "pve_uptime_line" }
+  ]
+}

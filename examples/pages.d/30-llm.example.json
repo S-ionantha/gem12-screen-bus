@@ -1,0 +1,37 @@
+{
+  "id": "llm-status",
+  "enabled": false,
+  "title": "LLM · Inference",
+  "provider": "llm",
+  "subtitle_key": "llm_endpoint",
+  "template": "grid-2x3",
+  "cards": [
+    { "widget": "metric", "title": "MODEL", "key": "llm_model", "color": "accent" },
+    { "widget": "metric", "title": "SPEED", "key": "llm_tps", "color": "ok" },
+    {
+      "widget": "bar",
+      "title": "VRAM",
+      "key": "llm_vram_text",
+      "value_key": "llm_vram_pct",
+      "min": 0,
+      "max": 100,
+      "thresholds": { "warn": 75, "danger": 90 }
+    },
+    {
+      "widget": "bar",
+      "title": "GPU TEMP",
+      "key": "pve_gpu_temp_text",
+      "value_key": "pve_gpu_temp_val",
+      "min": 20,
+      "max": 95,
+      "thresholds": { "warn": 70, "danger": 85 }
+    },
+    { "widget": "metric", "title": "QUEUE", "key": "llm_queue", "color": "text_primary" },
+    { "widget": "metric", "title": "BACKEND", "key": "llm_backend", "color": "ok" }
+  ],
+  "footer": [
+    { "key": "llm_status" },
+    { "key": "pve_load_line" },
+    { "key": "pve_uptime_line" }
+  ]
+}

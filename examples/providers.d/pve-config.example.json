@@ -1,0 +1,13 @@
+{
+  "primary_bridge": "vmbr0",
+  "nics": ["eth0", "eth1"],
+  "throughput_nic": "eth0",
+  "storages": [
+    { "key": "storage0", "type": "zfs", "target": "rpool" },
+    { "key": "storage1", "type": "lvmthin", "target": "pve/data" },
+    { "key": "storage2", "type": "mount", "target": "/" }
+  ],
+  "featured_vmids": [100, 101, 102, 103],
+  "interval_sec": 2,
+  "slow_interval_sec": 10
+}

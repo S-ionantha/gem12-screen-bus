@@ -1,0 +1,2 @@
+# Stable symlink for GEM12 built-in 960x376 USB-UART auxiliary display
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="90a1", SYMLINK+="gem12-lcd", GROUP="dialout", MODE="0660"

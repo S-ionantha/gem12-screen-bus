@@ -1,0 +1,12 @@
+{
+  "http_bind": "127.0.0.1",
+  "http_port": 9180,
+  "allow_cidrs": [
+    "127.0.0.0/8",
+    "192.0.2.0/24"
+  ],
+  "token_file": "",
+  "theme": "obsidian-cyan",
+  "switch_time": 15,
+  "refresh": 1
+}
